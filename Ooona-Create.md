@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Overview](#Overview)
-2. [What is Ooona Create](#What-is-Ooona-Create)
+2. [Ooona Create](#Ooona-Create)
 3. [Important Concepts](#Important-Concepts)
 4. [Creating a Subtitle Project](#Creating-a-Subtitle-Project)
 5. [Uploading a Video](#Uploading-a-Video)
@@ -13,9 +13,11 @@
 # Overview
 Here you can find instructions on how to [create a subtitle project](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-a-subtitle-project) using Ooona Create, [upload a video](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#uploading-a-video) to your project, [adjust your project settings](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#adjusting-the-project-settings), [create subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-subtitles) for your uploaded video and [export your subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#exporting-your-subtitles).
 
-# What is Ooona Create
+# Ooona Create
+## Summary
 Ooona Create is a professional online tool that allows you to create and edit [captions](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#captioning) and [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) in any language, using a simple and intuitive web interface. It allows frame-accurate text timing with advanced timeline, video grid for precise caption positioning on the screen, [audio waveform](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#waveform) and scene-change detection for accurate [subtitle spotting](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#spotting).
 
+## Example
 ![Screenshot of Ooona Create](https://github.com/mleonarr/Sample-project-for-class/blob/main/Ooona%20Create.jpg)
 
 
