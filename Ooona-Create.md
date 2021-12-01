@@ -125,7 +125,7 @@ Alternatively, if you need your subtitles in a different language, you can go to
 To be able to watch your video with subtitles in a different environment, you have to export your subtitle file. This section describes how to do that.
 
 ## Prerequisites
-* You have created subtitles for your video.
+* You have [created subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-subtitles) for your video.
 
 ## Steps
 1. In the top menu, click **Import/Export**.
