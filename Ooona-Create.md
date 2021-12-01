@@ -22,6 +22,8 @@ Ooona Create is a professional online tool that allows you to create and edit [c
 
 
 # Important Concepts
+This section defines some important concepts: captioning, subtitling, spotting and waveform.
+
 ## Captioning
 Captioning refers to the transcription or translation of the dialogue, sound effects, relevant musical cues, and other relevant audio information when sound is unavailable or not clearly audible (for example, when the viewer is deaf or hard-of-hearing).
 The important aspect is that captions are designed for viewers who cannot hear the audio in a video.
@@ -38,10 +40,11 @@ Spotting is the process of defining the in and out times of individual subtitles
 A waveform is a graphical representation of an audio signal or recording. It shows the changes in amplitude over a certain amount of time.
 
 # Creating a Subtitle Project
-To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) for a video using [Ooona Create](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#what-is-ooona-create), you need to create a subtitle project.
+## Summary
+To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) for a video using [Ooona Create](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#ooona-create), you need to create a subtitle project. This section describes how to do that.
 
 ## Prerequisites
-* You have a license for [Ooona Create](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#what-is-ooona-create).
+* You have a license for [Ooona Create](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#ooona-create).
 * You are logged into your account.
 
 ## Steps
@@ -50,10 +53,12 @@ To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/
 3. Enter the name of your project.
 4. Click **Create**.
 
-Now that you have a subtitle project, you can upload your video.
+## Result
+Now you have a subtitle project to which you can upload the video you want to subtitle.
 
 # Uploading a Video
-To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) for your video, you need to upload it first.
+## Summary
+To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) for your video, you need to upload it first. This section describes how to do that.
 
 ## Prerequisites
 * You have [created a subtitle project](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-subtitles).
@@ -69,10 +74,12 @@ To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/
 * Select a media file saved in your Dropbox.
 5. Click **OK**.
 
-Now that your video has been uploaded to your project, you can adjust the project settings.
+## Result
+Now your video has been uploaded to your project and you can adjust the project settings.
 
 # Adjusting the Project Settings
-To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) that fit your needs, you must adjust the project settings.
+## Summary
+To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) that fit your needs, you must adjust the project settings. This section describes how to do that.
 
 ## Prerequisites
 * You have [created a subtitle project](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-subtitles).
@@ -85,9 +92,11 @@ To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/
 4. In the pop-up window, adjust the settings according to your needs.
 5. Click **Apply**.
 
+## Result
 Now your project is ready and you can start creating subtitles.
 
 # Creating Subtitles
+## Summary
 This section explains how to create subtitles for your video.
 
 ## Prerequisites
@@ -106,12 +115,14 @@ This section explains how to create subtitles for your video.
 9. Create a new blank subtitle by pressing **Enter**.
 10. Repeat steps 1 to 9 until you have reached the end of your video.
 
-Now that you have created subtitles for your entire video, you are ready to [export your subtitle file](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#exporting-your-subtitles).
+## Result
+You have now created subtitles for your entire video and you are ready to [export your subtitle file](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#exporting-your-subtitles).
 
 Alternatively, if you need your subtitles in a different language, you can go to the corresponding [Ooona tool](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#list-of-ooona-tools) to translate the subtitles you have created.
 
 # Exporting Your Subtitles
-To be able to watch your video with subtitles in a different environment, you have to export your subtitle file.
+## Summary
+To be able to watch your video with subtitles in a different environment, you have to export your subtitle file. This section describes how to do that.
 
 ## Prerequisites
 * You have created subtitles for your video.
@@ -123,9 +134,14 @@ To be able to watch your video with subtitles in a different environment, you ha
 4. Set the relevant settings according to your needs.
 5. Click **Export**.
 
-Now that you have exported your subtitles, you can watch your subtitled video.
+## Result
+You have exported your subtitles and can start watching your subtitled video.
 
 # Supported Video Formats
+## Summary
+This section lists the video formats supported by Ooona.
+
+## Video Formats
 Ooona Tools support videos that are supported by your browser.
 This means you can use:
 * .mp4
@@ -133,8 +149,10 @@ This means you can use:
 * .webm
 
 # List of Ooona Tools
-Ooona Tools are professional online tools for [subtitling](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) and [captioning](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#captioning).
+## Summary
+In this section, you can find a list of the Ooona Tools available. Ooona Tools are professional online tools for [subtitling](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) and [captioning](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#captioning).
 
+## Tools
 | Tool | Description |
 --- | ---
 | Create | Create and edit captions and subtitles in any language. |
