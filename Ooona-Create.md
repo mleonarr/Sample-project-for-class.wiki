@@ -82,7 +82,7 @@ Now your video has been uploaded to your project and you can adjust the project 
 To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) that fit your needs, you must adjust the project settings. This section describes how to do that.
 
 ## Prerequisites
-* You have [created a subtitle project](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-subtitles).
+* You have [created a subtitle project](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-a-subtitle-project).
 * You have [uploaded the video](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#uploading-a-video) you wish to subtitle.
 
 ## Steps
