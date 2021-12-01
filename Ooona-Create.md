@@ -61,7 +61,7 @@ Now you have a subtitle project to which you can upload the video you want to su
 To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) for your video, you need to upload it first. This section describes how to do that.
 
 ## Prerequisites
-* You have [created a subtitle project](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-subtitles).
+* You have [created a subtitle project](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-a-subtitle-project).
 * You have a video in one of the [formats supported](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#supported-video-formats) by Ooona Create.
 
 ## Steps
