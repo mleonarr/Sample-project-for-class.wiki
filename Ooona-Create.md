@@ -88,9 +88,8 @@ To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/
 ## Steps
 1. In the top menu, click **Settings**.
 2. In the drop-down menu, click **Project Settings**.
-3. Select **Open video/audio file**.
-4. In the pop-up window, adjust the settings according to your needs.
-5. Click **Apply**.
+3. In the pop-up window, adjust the settings according to your needs.
+4. Click **Apply**.
 
 ## Result
 Now your project is ready and you can start creating subtitles.
