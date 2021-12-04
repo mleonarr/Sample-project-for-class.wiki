@@ -69,8 +69,9 @@ Now you have a subtitle project to which you can upload the video you want to su
 To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) for your video, you need to upload it first. This section describes how to do that.
 
 ## Prerequisites
+* You are logged into your account.
 * You have [created a subtitle project](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-a-subtitle-project).
-* You have a video in one of the [formats supported](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#supported-video-formats) by Ooona Create.
+* You have a video in one of the [supported formats](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#supported-video-formats).
 
 ## Steps
 1. Open your project.
@@ -95,12 +96,13 @@ Now your video has been uploaded to your project and you can adjust the project 
 To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#subtitling) that fit your needs, you must adjust the project settings. This section describes how to do that.
 
 ## Prerequisites
+* You are logged into your account.
 * You have [created a subtitle project](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-a-subtitle-project).
 * You have [uploaded the video](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#uploading-a-video) you wish to subtitle.
 
 ## Steps
 1. In the top menu, click **Settings**.
-2. In the drop-down menu, click **Project Settings**.
+2. In the drop-down menu, select **Project Settings**.
 
 ![Screenshot of Settings menu](https://github.com/mleonarr/Sample-project-for-class/blob/main/project%20settings%201_small_arrow.jpg)
 
@@ -117,6 +119,8 @@ Now your project is ready and you can start creating subtitles.
 This section explains how to create subtitles for your video.
 
 ## Prerequisites
+* You are logged into your account.
+* You have [created a subtitle project](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-a-subtitle-project).
 * You have [uploaded the video](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#uploading-a-video).
 * You have [adjusted the project settings](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#adjusting-the-project-settings).
 
@@ -128,10 +132,13 @@ This section explains how to create subtitles for your video.
 
 3. Pause the video using the pause button under the video as soon as you hear speech.
 4. Type the text of your first subtitle in the box that appears on the right side of the video.
-5. Set the subtitle in-time to indicate that this is the start of your subtitle (by default, the hotkey is Alt+home).
+
+![Screenshot of subtitle box](https://github.com/mleonarr/Sample-project-for-class/blob/main/Subtitle%20box_arrow.png)
+
+5. Set the subtitle in-time to indicate that this is the start of your subtitle (by default, the hotkey is Alt+Home).
 6. Continue playing the video.
 7. Pause the video as soon as the speech stops or when you think it should be the end of your subtitle.
-8. Set the out-time to indicate that this is the end of your subtitle (by default, the hotkey is Alt+end).
+8. Set the out-time to indicate that this is the end of your subtitle (by default, the hotkey is Alt+End).
 9. Create a new blank subtitle by pressing **Enter**.
 10. Repeat steps 1 to 9 until you have reached the end of your video.
 
@@ -145,6 +152,7 @@ Alternatively, if you need your subtitles in a different language, you can go to
 To be able to watch your video with subtitles in a different environment, you have to export your subtitle file. This section describes how to do that.
 
 ## Prerequisites
+* You are logged into your account.
 * You have [created subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/Ooona-Create#creating-subtitles) for your video.
 
 ## Steps
