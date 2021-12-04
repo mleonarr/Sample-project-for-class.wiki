@@ -26,15 +26,18 @@ This section defines some important concepts: captioning, subtitling, spotting a
 
 ## Captioning
 Captioning refers to the transcription or translation of the dialogue, sound effects, relevant musical cues, and other relevant audio information when sound is unavailable or not clearly audible (for example, when the viewer is deaf or hard-of-hearing).
+
 The important aspect is that captions are designed for viewers who cannot hear the audio in a video.
-Captions can either be open or closed. The term "closed" indicates that the captions are not visible until activated by the viewer, usually via the remote control or menu option. On the other hand, "open" captions are visible to all viewers as they are embedded in the video.
+
+Captions can either be open or closed. The term "closed" indicates that the captions are not visible until activated by the viewer, usually via the remote control or a menu option. On the other hand, "open" captions are visible to all viewers as they are embedded in the video.
 
 ## Subtitling
-Subtitling is a linguistic practice which consists in offering, generally in the lower por-tion of the screen, a written text which sets out to recount the actors' dialogues and the discursive elements that form part of the image (letters, graffiti, etc.) or the sound track (songs, off-screen voices, etc.).
-The important aspect is that subtitles are designed for viewers who can hear, but do not understand the language being spoken in the video.
+Subtitling is a linguistic practice which consists in offering, generally in the lower portion of the screen, a written text which sets out to recount the actors' dialogues and the discursive elements that form part of the image (letters, graffiti, etc.) or the sound track (songs, off-screen voices, etc.).
+
+The important aspect is that subtitles are designed for viewers who can hear, but do not understand the language spoken in the video.
 
 ## Spotting
-Spotting is the process of defining the in and out times of individual subtitles so that they are synchronized with the audio, and adhere to the minimum and maximum dur-ation times, taking the shot changes into consideration.
+Spotting is the process of defining the in- and out-times of individual subtitles so that they are synchronized with the audio, and adhere to the minimum and maximum duration times, taking the shot changes into consideration.
 
 ## Waveform
 A waveform is a graphical representation of an audio signal or recording. It shows the changes in amplitude over a certain amount of time.
@@ -50,8 +53,13 @@ To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/
 ## Steps
 1. Open **Ooona Create**.
 2. At the bottom of the Open Project pop-up window, click **New Project**.
+
+![Screenshot of Open Project window](https://github.com/mleonarr/Sample-project-for-class/blob/main/New%20project_small_arrow.jpg)
+
 3. Enter the name of your project.
 4. Click **Create**.
+
+![Screenshot of New Project window](https://github.com/mleonarr/Sample-project-for-class/blob/main/new%20project%20name_small_arrow.jpg)
 
 ## Result
 Now you have a subtitle project to which you can upload the video you want to subtitle.
@@ -68,11 +76,16 @@ To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/
 1. Open your project.
 2. In the top menu, click **Media**.
 3. Select **Open video/audio file**.
+
+![Screenshot of Media menu](https://github.com/mleonarr/Sample-project-for-class/blob/main/upload%20video%201_small_arrow.jpg)
+
 4. Do one of the following to select the video for which you want to create subtitles:
 * Browse your computer to select a video.
 * Enter a URL of a video available online.
 * Select a media file saved in your Dropbox.
 5. Click **OK**.
+
+![Screenshot of Open a video window](https://github.com/mleonarr/Sample-project-for-class/blob/main/upload%20video%203_small.jpg)
 
 ## Result
 Now your video has been uploaded to your project and you can adjust the project settings.
@@ -88,8 +101,13 @@ To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/
 ## Steps
 1. In the top menu, click **Settings**.
 2. In the drop-down menu, click **Project Settings**.
+
+![Screenshot of Settings menu](https://github.com/mleonarr/Sample-project-for-class/blob/main/project%20settings%201_small_arrow.jpg)
+
 3. In the pop-up window, adjust the settings according to your needs.
 4. Click **Apply**.
+
+![Screenshot of Project Settings window](https://github.com/mleonarr/Sample-project-for-class/blob/main/project%20settings_small_arrow.jpg)
 
 ## Result
 Now your project is ready and you can start creating subtitles.
@@ -105,6 +123,9 @@ This section explains how to create subtitles for your video.
 ## Steps
 1. Go to the start of the video file.
 2. Click the play button under the video.
+
+![Screenshot of Video buttons](https://github.com/mleonarr/Sample-project-for-class/blob/main/video%20buttons_small_marked.jpg)
+
 3. Pause the video using the pause button under the video as soon as you hear speech.
 4. Type the text of your first subtitle in the box that appears on the right side of the video.
 5. Set the subtitle in-time to indicate that this is the start of your subtitle (by default, the hotkey is Alt+home).
@@ -129,9 +150,14 @@ To be able to watch your video with subtitles in a different environment, you ha
 ## Steps
 1. In the top menu, click **Import/Export**.
 2. In the drop-down menu, select **Export file**.
+
+![Screenshot of Export menu](https://github.com/mleonarr/Sample-project-for-class/blob/main/export%201_small_marked.jpg)
+
 3. In the pop-up window, select your desired target format.
 4. Set the relevant settings according to your needs.
 5. Click **Export**.
+
+![Screenshot of Export window](https://github.com/mleonarr/Sample-project-for-class/blob/main/export%202_small_arrow.jpg)
 
 ## Result
 You have exported your subtitles and can start watching your subtitled video.
