@@ -54,12 +54,12 @@ To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/
 1. Open **Ooona Create**.
 2. At the bottom of the Open Project pop-up window, click **New Project**.
 
-![Screenshot of Open Project window](https://github.com/mleonarr/Sample-project-for-class/blob/main/New%20project_small_arrow.jpg)
+![Screenshot of Open Project window](https://github.com/mleonarr/Sample-project-for-class/blob/main/New%20project_small%20copy.jpg)
 
 3. Enter the name of your project.
 4. Click **Create**.
 
-![Screenshot of New Project window](https://github.com/mleonarr/Sample-project-for-class/blob/main/new%20project%20name_small_arrow.jpg)
+![Screenshot of New Project window](https://github.com/mleonarr/Sample-project-for-class/blob/main/new%20project%20name%202_small%20copy.jpg)
 
 ## Result
 Now you have a subtitle project to which you can upload the video you want to subtitle.
@@ -78,7 +78,7 @@ To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/
 2. In the top menu, click **Media**.
 3. Select **Open video/audio file**.
 
-![Screenshot of Media menu](https://github.com/mleonarr/Sample-project-for-class/blob/main/upload%20video%201_small_arrow.jpg)
+![Screenshot of Media menu](https://github.com/mleonarr/Sample-project-for-class/blob/main/upload%20video%201_small%20copy.jpg)
 
 4. Do one of the following to select the video for which you want to create subtitles:
 * Browse your computer to select a video.
@@ -104,12 +104,12 @@ To create [subtitles](https://github.com/mleonarr/Sample-project-for-class/wiki/
 1. In the top menu, click **Settings**.
 2. In the drop-down menu, select **Project Settings**.
 
-![Screenshot of Settings menu](https://github.com/mleonarr/Sample-project-for-class/blob/main/project%20settings%201_small_arrow.jpg)
+![Screenshot of Settings menu](https://github.com/mleonarr/Sample-project-for-class/blob/main/project%20settings%201_small%20copy.jpg)
 
 3. In the pop-up window, adjust the settings according to your needs.
 4. Click **Apply**.
 
-![Screenshot of Project Settings window](https://github.com/mleonarr/Sample-project-for-class/blob/main/project%20settings_small_arrow.jpg)
+![Screenshot of Project Settings window](https://github.com/mleonarr/Sample-project-for-class/blob/main/project%20settings%203_small%20copy.png)
 
 ## Result
 Now your project is ready and you can start creating subtitles.
@@ -165,7 +165,7 @@ To be able to watch your video with subtitles in a different environment, you ha
 4. Set the relevant settings according to your needs.
 5. Click **Export**.
 
-![Screenshot of Export window](https://github.com/mleonarr/Sample-project-for-class/blob/main/export%202_small_arrow.jpg)
+![Screenshot of Export window](https://github.com/mleonarr/Sample-project-for-class/blob/main/export%203_small%20copy.jpg)
 
 ## Result
 You have exported your subtitles and can start watching your subtitled video.
